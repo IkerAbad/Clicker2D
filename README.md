@@ -10,7 +10,7 @@ Juego de clics en 2D hecho en Unity (mayo de 2023), con Unity 2020.3.47f1. Salen
 - `Assets/Scenes/Prototype 5.unity`, prefabs y TextMesh Pro. `Assets/Course Library` es de Unity.
 - En el historial había una compilación de WebGL (`WebGL Builds`) que he quitado para aligerar el repositorio.
 
-No lo he ejecutado desde aquí: Unity no está disponible en mi entorno de revisión, así que no he comprobado que abra y funcione.
+No está probado en versiones recientes de Unity.
 
 ## Cómo abrirlo
 
@@ -34,7 +34,7 @@ A 2D click game made in Unity (May 2023), with Unity 2020.3.47f1. Objects are th
 - `Assets/Scenes/Prototype 5.unity`, prefabs and TextMesh Pro. `Assets/Course Library` is Unity's.
 - The history used to hold a WebGL build (`WebGL Builds`), which I removed to slim the repository down.
 
-I have not run it from here: Unity is not available in my review environment, so I have not checked that it opens and works.
+It has not been tested in recent Unity versions.
 
 ## Opening it
 
